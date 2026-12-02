@@ -6,11 +6,11 @@
 
 <a href="https://www.linkedin.com/in/mohammed-nasreldin"><img src="https://readme-typing-svg.demolab.com/?lines=Analog+IC+Design+%C2%B7+CMOS+%C2%B7+gm%2FID+methodology;Cadence+Virtuoso+%C2%B7+xschem+%2B+ngspice;1st+Place+%C2%B7+IEEE+SI-Clash+Season+2;Also+exploring+Machine+Learning&font=Fira+Code&center=true&width=560&height=45&color=2A55E5&vCenter=true&size=20"></a>
 
-![Analog](https://img.shields.io/badge/Focus-Analog%20IC%20Design-2A55E5?style=flat-square)
+[![Analog](https://img.shields.io/badge/Focus-Analog%20IC%20Design-2A55E5?style=flat-square)](https://github.com/Mohammed-Nasr-Aldin/ITI-Analog-Design)
 ![GF180](https://img.shields.io/badge/Technology-GF180%20%7C%2065nm-0B1F4D?style=flat-square)
 ![Tools](https://img.shields.io/badge/Tools-Cadence%20Virtuoso%20%7C%20xschem%20%7C%20ngspice-2A55E5?style=flat-square)
 ![Method](https://img.shields.io/badge/Method-gm%2FID-0B1F4D?style=flat-square)
-![SI-Clash](https://img.shields.io/badge/IEEE%20SI--Clash%20S2-1st%20Place%20%F0%9F%8F%86-C8102E?style=flat-square)
+[![SI-Clash](https://img.shields.io/badge/IEEE%20SI--Clash%20S2-1st%20Place%20%F0%9F%8F%86-C8102E?style=flat-square)](https://mohammed-nasr-aldin.github.io/PMU-IEEE-Competition-/)
 ![ML](https://img.shields.io/badge/Also-Machine%20Learning-8592A8?style=flat-square)
 
 </div>
