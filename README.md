@@ -4,12 +4,13 @@
 
 ### Analog IC Design Engineer · Electronics & Communication Engineering Student
 
-<a href="https://www.linkedin.com/in/mohammed-nasreldin"><img src="https://readme-typing-svg.demolab.com/?lines=Analog+IC+Design+%C2%B7+CMOS+%C2%B7+gm%2FID+methodology;Cadence+Virtuoso+%C2%B7+xschem+%2B+ngspice;Also+exploring+Machine+Learning&font=Fira+Code&center=true&width=560&height=45&color=2A55E5&vCenter=true&size=20"></a>
+<a href="https://www.linkedin.com/in/mohammed-nasreldin"><img src="https://readme-typing-svg.demolab.com/?lines=Analog+IC+Design+%C2%B7+CMOS+%C2%B7+gm%2FID+methodology;Cadence+Virtuoso+%C2%B7+xschem+%2B+ngspice;1st+Place+%C2%B7+IEEE+SI-Clash+Season+2;Also+exploring+Machine+Learning&font=Fira+Code&center=true&width=560&height=45&color=2A55E5&vCenter=true&size=20"></a>
 
 ![Analog](https://img.shields.io/badge/Focus-Analog%20IC%20Design-2A55E5?style=flat-square)
 ![GF180](https://img.shields.io/badge/Technology-GF180%20%7C%2065nm-0B1F4D?style=flat-square)
 ![Tools](https://img.shields.io/badge/Tools-Cadence%20Virtuoso%20%7C%20xschem%20%7C%20ngspice-2A55E5?style=flat-square)
 ![Method](https://img.shields.io/badge/Method-gm%2FID-0B1F4D?style=flat-square)
+![SI-Clash](https://img.shields.io/badge/IEEE%20SI--Clash%20S2-1st%20Place%20%F0%9F%8F%86-C8102E?style=flat-square)
 ![ML](https://img.shields.io/badge/Also-Machine%20Learning-8592A8?style=flat-square)
 
 </div>
@@ -26,11 +27,70 @@
 
 Analog IC design engineer with a strong foundation in analog IC design, semiconductor devices, and CMOS circuit design. Skilled in circuit analysis and simulation with **Cadence Virtuoso** and **xschem/ngspice**, using the **gm/ID** design methodology. ECE student at **Ain Shams University**, Cairo, Egypt (expected 2028).
 
+**1st place** in the IEEE SI-Clash Season 2 design competition, as team leader of a three-person team that designed an ultra-low-power PMU.
+
 Alongside analog design, I also build machine learning projects — data analysis, modeling, and deployed dashboards.
 
 ---
 
+## 🏆 Achievement
+
+### 🥇 1st Place — IEEE SI-Clash Season 2
+
+**Ultra-Low-Power Power Management Unit (PMU) for a Biomedical Sensor Interface**
+
+Team leader, together with [Ahmed Habbal](https://www.linkedin.com/in/ahmed-habbal) and [Maryam Tamer](https://www.linkedin.com/in/maryam-tamer-03827b331).
+
+🌐 [Interactive website](https://mohammed-nasr-aldin.github.io/PMU-IEEE-Competition-/) · 📁 [Repository](https://github.com/Mohammed-Nasr-Aldin/PMU-IEEE-Competition-)
+
+### What the PMU does
+
+A 3 V battery has to power a biomedical sensor for 90 days. The PMU turns it into stable, low-noise rails while using almost no current itself:
+
+- **Bandgap reference (BGR):** a 1 V reference that stays put over temperature.
+- **Bias generator:** a 100 nA current for the other blocks, trimmed with a 6-bit code to cancel process corners.
+- **LDO:** a clean 1.2 V supply for the sensor, with a load of 1 µA to 50 µA.
+- **Power-on reset (PoR):** keeps everything off until the battery is high enough.
+- **DFT:** test switches to sense and force the internal nodes from outside.
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Mohammed-Nasr-Aldin/PMU-IEEE-Competition-/main/system-arch-beige.png" alt="PMU system architecture" width="90%">
+</p>
+
+### Results
+
+<table align="center">
+  <thead>
+    <tr>
+      <th align="center">Metric</th>
+      <th align="center">Spec</th>
+      <th align="center">Result</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr><td align="center">Total PMU current (max)</td><td align="center">≤ 19.44 µA</td><td align="center">18.76 µA</td></tr>
+    <tr><td align="center">Power-down current</td><td align="center">≤ 1 nA</td><td align="center">75 pA</td></tr>
+    <tr><td align="center">DFT leakage</td><td align="center">≤ 100 pA</td><td align="center">87 pA</td></tr>
+    <tr><td align="center">PMU start-up</td><td align="center">≤ 5 ms</td><td align="center">&lt; 1 ms</td></tr>
+    <tr><td align="center">BGR PSRR</td><td align="center">≥ 10 dB</td><td align="center">14.96 dB</td></tr>
+    <tr><td align="center">LDO PSRR</td><td align="center">≥ 10 dB</td><td align="center">12.23 dB</td></tr>
+    <tr><td align="center">PoR hysteresis</td><td align="center">≤ 200 mV</td><td align="center">28 mV</td></tr>
+  </tbody>
+</table>
+
+Every simulated metric meets its spec, over process corners, 5 °C to 45 °C and a 2.3 V to 3.2 V battery. The full report, plots and the calibration game are on the website.
+
+---
+
 ## 🔬 Analog IC Design — primary focus
+
+### ⚡ Ultra-Low-Power PMU — SI-Clash IEEE, Season 2
+
+**[📁 PMU-IEEE-Competition](https://github.com/Mohammed-Nasr-Aldin/PMU-IEEE-Competition-)** · **[🌐 Interactive website](https://mohammed-nasr-aldin.github.io/PMU-IEEE-Competition-/)**
+
+A battery-powered PMU for a biomedical sensor interface: a bandgap reference, a trimmed 100 nA bias generator, an LDO, a power-on reset and a test (DFT) network. Explore the circuits, the calibration game and the results on the website.
+
+### 📚 CMOS Analog IC Design (ITI)
 
 **[📁 CMOS Analog IC Design (ITI)](https://github.com/Mohammed-Nasr-Aldin/ITI-Analog-Design)** · **[🌐 Live site](https://mohammed-nasr-aldin.github.io/ITI-Analog-Design)**
 
@@ -44,6 +104,10 @@ Alongside analog design, I also build machine learning projects — data analysi
     </tr>
   </thead>
   <tbody>
+    <tr>
+      <td align="center"><b>Ultra-low-power PMU (SI-Clash, 1st place)</b></td>
+      <td align="center">Bandgap reference, trimmed 100 nA bias generator, LDO, power-on reset and DFT sense/force network, designed as a team of three</td>
+    </tr>
     <tr>
       <td align="center"><b>Two-stage rail-to-rail CMOS op-amp</b></td>
       <td align="center">Full-custom 65 nm design, floating class-AB output stage, verified across process corners (DC, AC/stability, noise, transient) in Cadence Virtuoso/Spectre</td>
@@ -130,7 +194,7 @@ Alongside analog design, I also build machine learning projects — data analysi
   <tbody>
     <tr>
       <td align="center"><b>Analog & Mixed-Signal Design</b></td>
-      <td align="center">Analog IC Design, CMOS Fundamentals, Circuit Analysis, Logic Design</td>
+      <td align="center">Analog IC Design, Power Management (BGR, LDO, bias generation, POR), Design for Test (DFT), CMOS Fundamentals, Circuit Analysis, Logic Design</td>
     </tr>
     <tr>
       <td align="center"><b>EDA & Simulation</b></td>
@@ -138,7 +202,7 @@ Alongside analog design, I also build machine learning projects — data analysi
     </tr>
     <tr>
       <td align="center"><b>Programming</b></td>
-      <td align="center">C++, Python, JavaScript, VS Code</td>
+      <td align="center">C++, Python, JavaScript, React, VS Code</td>
     </tr>
     <tr>
       <td align="center"><b>Machine Learning & Data</b></td>
